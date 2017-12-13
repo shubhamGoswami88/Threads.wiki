@@ -1,4 +1,6 @@
 
+***
+
 **IllegalMonitorStateException from notify**
 
 The case occurs when you try to call Object.notify() or Object.notifyAll() from outside of synchronization block. In the following code, we create an object that will be our lock, but we will not acquire it’s monitor using synchronized keyword and try to notify other threads waiting on this thread’s monitor to resume work:
@@ -22,3 +24,44 @@ We don’t own lock object’s monitor so it throws an exception:!
 java.lang.IllegalMonitorStateException
 	at java.lang.Object.notify(Native Method)
 	at threadsandconcurrency.IllegalStateOfException.run(IllegalStateOfException.java:9)
+
+
+***
+
+
+# notify with object’s monitor
+
+To fix the above case we have to obtain monitor for the lock using synchronized keyword:
+`Object lock = new Object();
+
+synchronized (lock) {
+
+    // now we can notify other threads:
+
+    lock.notify();
+}`
+
+System.out.println("Synchronized notify works!");
+
+Now the exception is gone because we’ve got lock’s monitor:
+Synchronized notify works!
+
+# IllegalMonitorStateException from wait
+
+The Object.wait() case is very similar to the problem with Object.notify(). Again we try to operate on lock without obtaining it’s monitor first:
+System.out.println("In broken wait...");
+
+`Object lock = new Object();
+
+try {
+
+    lock.wait();
+
+} catch (InterruptedException | IllegalMonitorStateException e) {
+  
+  e.printStackTrace();
+
+}`
+
+And again the object’s monitor is in illegal state:
+
