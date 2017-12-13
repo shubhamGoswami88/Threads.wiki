@@ -1,7 +1,5 @@
 
-***
-
-**IllegalMonitorStateException from notify**
+# **IllegalMonitorStateException from notify**
 
 The case occurs when you try to call Object.notify() or Object.notifyAll() from outside of synchronization block. In the following code, we create an object that will be our lock, but we will not acquire it’s monitor using synchronized keyword and try to notify other threads waiting on this thread’s monitor to resume work:
 
@@ -49,6 +47,7 @@ Synchronized notify works!
 # IllegalMonitorStateException from wait
 
 The Object.wait() case is very similar to the problem with Object.notify(). Again we try to operate on lock without obtaining it’s monitor first:
+
 System.out.println("In broken wait...");
 
 `Object lock = new Object();
