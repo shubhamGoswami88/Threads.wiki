@@ -1,6 +1,6 @@
 # **Inter Thread Communication.**
 Two threads can communicate with each other by using wait notify and notifyall methods.
-* The thread which is expecting updation is responsible to call wait method then immediately the thread will enter into waiting state
+* The thread which is expecting updation is responsible to call wait method then immediately the thread will enter into the waiting state
 * Thread which is responsible to perform updation, After performing the updation it is responsible to call notify method then waiting thread will get that notification and continue its execution with those updated items.
 
 # **wait notify and notify and notifyall method present in object class??** 
