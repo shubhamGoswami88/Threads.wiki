@@ -10,6 +10,7 @@ Ex-Student,Stack object.
 1. To call wait notify and notiyall methods on any object, thread should be owner of that object and thread should haves lock of that object,and thread should be inside synchronized area. 
 Hence we can call wait ,notiy notifyall method only from the synchronized area other wise we will get run time exception **IllegalMonitorStateException**
 2. if a thread calls wait method of any object it immediately release the lock of that particular object and enter into waiting state.
+if a thread calls notify method on any object it releases the lock of that object but not immediately accept wait notify and notify all there is no other  method where thread releases the lock.
 
 
 
