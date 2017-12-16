@@ -18,15 +18,20 @@ Ex-Student,Stack object.
 * Accept wait notify and notify all there is no other  method where thread releases the lock.
 
 ***
-conclusion:-
-which of the following is valid
+**conclusion:-**
+**which of the following is valid**
 
-1)if a thread calls wait method imminently it will enter into waiting state without releasing any lock-Invalid
-2)if a thread calls a wait method it releases the lock of that object but not immediately-invalid
-3)if thread calls wait method on any object it will releases all locks acquired by the threads and immediately enter into waiting state-Invalid (in only releases lock only in corresponding object) 
-4)if thread call wait method on any object it immediately releases lock of that particulate object and enter into waiting state
-5)if a thread calls notify method on any objects it immediately releases lock of that particulate object-Invalid
-6)if thread call notify method on any object it releases the lock of that object but may not immediately-valid
+* if a thread calls wait method immediately it will enter into waiting state without releasing any lock-**Invalid**
+
+* if a thread calls a wait method it releases the lock of that object but not immediately-**invalid**
+
+* if thread calls wait method on any object it will releases all locks acquired by the threads and immediately enter into waiting state-**Invalid (in only releases lock only in corresponding object) **
+
+* if thread call wait method on any object it immediately releases lock of that particulate object and enter into waiting state-**Valid**
+
+* if a thread calls notify method on any objects it immediately releases lock of that particulate object-**Invalid**
+
+* if thread call notify method on any object it releases the lock of that object but may not immediately-**valid**
 
 
 
