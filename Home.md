@@ -1,4 +1,13 @@
+# **Inter Thread Communication.**
+Two threads can communicate with each other by using wait notify and notifyall methods.
+* The thread which is expecting updation is responsible to call wait method then immediately the thread will enter into waiting state
+* Thread which is responsible to perform updation, After performing the updation it is responsible to call notify method then waiting thread will get that notification and continue its execution with those updated items.
 
+# **wait notify and notify and notifyall method present in object class??** 
+
+
+
+Wait No
 # **IllegalMonitorStateException from notify**
 
 The case occurs when you try to call Object.notify() or Object.notifyAll() from outside of synchronization block. In the following code, we create an object that will be our lock, but we will not acquire it’s monitor using synchronized keyword and try to notify other threads waiting on this thread’s monitor to resume work:
