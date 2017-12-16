@@ -7,7 +7,7 @@ Two threads can communicate with each other by using wait notify and notifyall m
 Because thread can call these methods on any java object that's why these object present in Object Class.
 Ex-Student,Stack object.
 
-* To call wait notify and notifyall methods on any object, thread should be owner of that object and thread should haves lock of that object,and thread should be inside synchronized area. 
+* To call wait notify and notifyall methods on any object, thread should be owner of that object and have a lock of that object,and must have inside in synchronized area. 
 
 * Hence we can call wait ,notify notifyall method only from the synchronized area other wise we will get run time exception **IllegalMonitorStateException**
 
