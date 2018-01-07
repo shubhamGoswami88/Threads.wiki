@@ -10,10 +10,6 @@ Java multi threads example to show you how to use **Semaphore **and **Mutex **to
 1.	Semaphores – Restrict the number of threads that can access a resource. Example, limit max 10 connections to access a file simultaneously.
 2.	Mutex – Only one thread to access a resource at once. Example, when a client is accessing a file, no one else should have access the same file at the same time.
 
-A semaphore controls access to a shared resource by using permits in java.
-
-    If permits are greater than zero, then semaphore allow access to shared resource.
-    If permits are zero or less than zero, then semaphore does not allow access to shared resource.
 
 
 
