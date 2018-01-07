@@ -53,6 +53,29 @@ If permits number of permits are not available then the current thread becomes d
   Releases permits number of permits and increases the number of available permits by permits.
   For releasing lock by calling release(int permits) method it’s not mandatory that thread must have acquired permit by calling acquire()/acquire(int permit) method.
 
+**Application of Semaphore in real world (for solving Producer Consumer problem in java) >**
+
+Semaphore can be used for implementing Producer Consumer pattern in java.
+
+But how Semaphore can be used for implementing Producer Consumer pattern?
+
+Semaphore on producer is created with permit =1. So, that producer can get the permit to produce.
+Semaphore on consumer is created with permit =0. So, that consumer could wait for permit to consume. [because initially producer hasn’t produced any product]
+
+Producer gets permit by calling semaphoreProducer.acquire() and starts producing, after producing it calls semaphoreConsumer.release(). So, that consumer could get the  permit to consume.
+
+**semaphoreProducer.acquire();**
+**System.out.println("Produced : "+i);**
+**semaphoreConsumer.release();**
+
+Consumer gets permit by calling semaphoreConsumer.acquire() and starts consuming, after consuming it calls semaphoreProducer.release(). So, that producer could get the  permit to produce.
+
+**semaphoreConsumer.acquire();**
+**System.out.println("Consumed : "+i);**
+**semaphoreProducer.release();**
+
+
+
 
 
 
