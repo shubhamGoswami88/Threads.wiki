@@ -65,13 +65,17 @@ Semaphore on consumer is created with permit =0. So, that consumer could wait fo
 Producer gets permit by calling semaphoreProducer.acquire() and starts producing, after producing it calls semaphoreConsumer.release(). So, that consumer could get the  permit to consume.
 
 **semaphoreProducer.acquire();**
+
 **System.out.println("Produced : "+i);**
+
 **semaphoreConsumer.release();**
 
 Consumer gets permit by calling semaphoreConsumer.acquire() and starts consuming, after consuming it calls semaphoreProducer.release(). So, that producer could get the  permit to produce.
 
 **semaphoreConsumer.acquire();**
+
 **System.out.println("Consumed : "+i);**
+
 **semaphoreProducer.release();**
 
 
